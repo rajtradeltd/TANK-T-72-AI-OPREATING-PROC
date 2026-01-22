@@ -1,0 +1,7 @@
+{
+  "name": "Tactical Fire Control System (TFCS) Interface",
+  "description": "A high-fidelity military-grade tactical display interface featuring status monitoring for ammunition loading, stabilization, power systems, and firing gear, complete with a simulated viewport and tactical controls.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
